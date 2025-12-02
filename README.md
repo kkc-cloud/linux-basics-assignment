@@ -1,5 +1,6 @@
 # Linux Basics – Assignment
-
+## Google link.
+https://docs.google.com/document/d/1gsryfCjb5B2PyOF0JXYg9iRofZe6rdT34_GjXqkdiAc/edit?usp=sharing
 ## 1. Creating & Renaming Files
 mkdir test_dir
 touch test_dir/example.txt
